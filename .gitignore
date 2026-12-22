@@ -1,0 +1,37 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode and cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Testing and temporary files
+.pytest_cache/
+*.tmp
+*.log
+_temp_*
+
+# Downloaded YOLO model weights (auto-downloaded on first run)
+models/*.pt
+
+# Ultralytics default run output directory
+runs/
+
+# User-provided sample videos (keep folder marker only)
+sample_videos/*
+!sample_videos/.gitkeep
+
+# Generated outputs (keep folder marker and sample detection screenshot)
+outputs/*
+!outputs/.gitkeep
+!outputs/bus_detected.jpg
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
